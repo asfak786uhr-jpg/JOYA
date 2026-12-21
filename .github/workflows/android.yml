@@ -35,3 +35,7 @@ jobs:
         with:
           name: JOYA-AI-APK
           path: app/build/outputs/apk/debug/app-debug.apk
+      - name: Install Android SDK
+        run: |
+          yes | sdkmanager --licenses
+          sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
