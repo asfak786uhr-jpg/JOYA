@@ -1,0 +1,6 @@
+.gradle/
+**/build/
+gradle-8.11.1/
+gradle-8.11.1-bin.zip
+local.properties
+.idea/
